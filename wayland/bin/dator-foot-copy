@@ -1,0 +1,5 @@
+#!/usr/bin/env python3
+import subprocess
+selected = subprocess.run(["wl-paste", "--primary", "--no-newline", "--type", "text"], capture_output=True)
+if selected.returncode == 0 and selected.stdout:
+    subprocess.run(["wl-copy", "--type", "text/plain;charset=utf-8"], input=selected.stdout, check=True)

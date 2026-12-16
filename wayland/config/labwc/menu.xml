@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<openbox_menu>
+  <menu id="root-menu" label="Desktop">
+    <item label="Terminal"><action name="Execute" command="foot"/></item>
+    <item label="Files"><action name="Execute" command="thunar"/></item>
+    <item label="Settings (if installed)"><action name="Execute" command="dator-settings"/></item>
+    <item label="Reconfigure"><action name="Reconfigure"/></item>
+  </menu>
+  <menu id="dator-foot-menu">
+    <item label="Copy"><action name="Execute" command="dator-foot-copy"/></item>
+    <item label="Paste"><action name="Execute" command="dator-foot-paste"/></item>
+  </menu>
+</openbox_menu>
