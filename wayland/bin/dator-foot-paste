@@ -1,0 +1,2 @@
+#!/bin/sh
+exec wtype -M ctrl -M shift -k v -m shift -m ctrl
