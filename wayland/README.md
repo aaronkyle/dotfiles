@@ -1,6 +1,6 @@
 # Arch on Wayland, December 2026
 
-A small snapshot of the personalized labwc desktop, imported from `arch-wayland-live.zip` on 2026-12-15. Foot's config and the included labwc keybindings were checked against the installed files. The launcher is a portable adaptation, and the labwc configuration and menu contain selected parts of the installed setup. The original X11 files remain in their original locations.
+A snapshot of my personalized `labwc` desktop. Foot's config and the included `labwc` keybindings were checked against the installed files. The launcher is a portable adaptation, and the `labwc` configuration and menu contain selected parts of the installed setup. The original X11 files remain in their original locations.
 
 ## The daily desktop
 
